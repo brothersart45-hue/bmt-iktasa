@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMT IKTASA - Ikhtiar Tata Syariah Amanah | Solusi Keuangan Syariah Terpercaya</title>
+    <!-- Favicon Logo Asli Tanpa Perubahan -->
+    <link rel="icon" type="image/png" href="Gemini_Generated_Image_2.png">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        iktasa: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#1d4ed8',
+                            800: '#1e3a8a',
+                            900: '#172554',
+                            950: '#0b1536',
+                        },
+                        tealbrand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            200: '#99f6e4',
+                            300: '#5eead4',
+                            400: '#2dd4bf',
+                            500: '#06b6d4',
+                            600: '#0891b2',
+                            700: '#0e7490',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 12px 40px -10px rgba(23, 37, 84, 0.08)',
+                        'cyan': '0 10px 28px -5px rgba(6, 182, 212, 0.30)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-iktasa-800 selection:text-white overflow-x-hidden">
+
+    <!-- ==================== 1. NAVBAR HORIZONTAL PENUH ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-sky-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Asli BMT IKTASA di Kiri (Murni Tanpa Bingkai, Tanpa Filter, Tanpa Perubahan) -->
+                <a href="#beranda" class="flex items-center gap-3.5 shrink-0">
+                    <img src="Gemini_Generated_Image_2.png"
+                         onerror="if(!this.dataset.f1){this.dataset.f1='1';this.src='image_a0ea86.png';}else if(!this.dataset.f2){this.dataset.f2='1';this.src='Gemini_Generated_Image.png';}"
+                         alt="Logo BMT IKTASA" class="w-11 h-11 object-contain bg-transparent shrink-0">
+                    <div>
+                        <span class="block text-xl font-extrabold tracking-tight text-iktasa-950 leading-none">
+                            BMT <span class="text-transparent bg-clip-text bg-gradient-to-r from-iktasa-700 to-tealbrand-600">IKTASA</span>
+                        </span>
+                        <span class="block text-[11px] font-semibold text-iktasa-700 tracking-wide mt-1">
+                            Ikhtiar Tata Syariah Amanah
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Horizontal di Tengah -->
+                <nav class="hidden md:flex items-center gap-7 lg:gap-9 text-sm font-semibold text-slate-600">
+                    <a href="#beranda" class="hover:text-iktasa-600 transition-colors">Beranda</a>
+                    <a href="#tentang" class="hover:text-iktasa-600 transition-colors">Tentang</a>
+                    <a href="#produk" class="hover:text-iktasa-600 transition-colors">Produk &amp; Layanan</a>
+                    <a href="#simulasi" class="hover:text-iktasa-600 transition-colors">Simulasi</a>
+                    <a href="#kontak" class="hover:text-iktasa-600 transition-colors">Kontak</a>
+                </nav>
+
+                <!-- Tombol CTA Konsultasi Admin di Kanan (Tanpa Menampilkan Digit Nomor WA) -->
+                <div class="hidden md:flex items-center gap-3 shrink-0">
+                    <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA%20(Ikhtiar%20Tata%20Syariah%20Amanah),%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20keuangan%20syariah." target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-iktasa-800 via-iktasa-600 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-cyan-200"></i>
+                        <span>Konsultasi Admin</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-iktasa-900 hover:bg-sky-50 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sky-100 px-4 pt-2 pb-6 shadow-xl">
+            <div class="flex flex-col space-y-2 text-base font-semibold text-slate-700">
+                <a href="#beranda" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-sky-50 hover:text-iktasa-700">Beranda</a>
+                <a href="#tentang" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-sky-50 hover:text-iktasa-700">Tentang</a>
+                <a href="#produk" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-sky-50 hover:text-iktasa-700">Produk &amp; Layanan</a>
+                <a href="#simulasi" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-sky-50 hover:text-iktasa-700">Simulasi</a>
+                <a href="#kontak" class="mobile-link px-4 py-2.5 rounded-xl hover:bg-sky-50 hover:text-iktasa-700">Kontak</a>
+                <div class="pt-2">
+                    <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA%20(Ikhtiar%20Tata%20Syariah%20Amanah),%20saya%20ingin%20berkonsultasi." target="_blank" rel="noopener noreferrer"
+                       class="mobile-link w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-iktasa-800 to-tealbrand-600 text-white font-bold shadow-md">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-cyan-200"></i>
+                        <span>Konsultasi Admin</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION 2 KOLOM SEJAJAR ==================== -->
+    <section id="beranda" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-gradient-to-br from-iktasa-950 via-iktasa-900 to-tealbrand-700 text-white overflow-hidden">
+        <!-- Decorative Geometric Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="islamic-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+                        <path d="M40 0L80 40L40 80L0 40Z" fill="none" stroke="#38bdf8" stroke-width="1"/>
+                        <circle cx="40" cy="40" r="14" fill="none" stroke="#2dd4bf" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#islamic-grid)"/>
+            </svg>
+        </div>
+
+        <!-- Glowing Orbs -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-tealbrand-400/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-80 h-80 bg-iktasa-500/25 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kiri (7 Kolom) -->
+                <div class="lg:col-span-7 space-y-6 text-left">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-cyan-300/40 text-cyan-200 text-xs sm:text-sm font-semibold backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-cyan-300 animate-pulse"></span>
+                        <span>Lembaga Keuangan Mikro Syariah Terpercaya</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight leading-[1.15]">
+                        BMT IKTASA: <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-teal-200 to-sky-200">Ikhtiar Tata Syariah Amanah</span> &amp; Bebas Riba
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-sky-100/90 font-body max-w-2xl leading-relaxed">
+                        Hadir melayani masyarakat dan pelaku UMKM di wilayah <strong>Plumbon, Cirebon</strong> dan sekitarnya melalui layanan simpanan ringan, deposito syariah berjangka, serta pembiayaan usaha yang adil, transparan, dan menenangkan hati.
+                    </p>
+
+                    <!-- Dua Tombol CTA -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <a href="#kontak" onclick="preselectForm('Pembiayaan Murabahah (Modal Usaha & Barang)')"
+                           class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-tealbrand-500 to-iktasa-500 hover:from-tealbrand-400 hover:to-iktasa-400 text-white font-bold text-base shadow-cyan transition-all transform hover:-translate-y-0.5">
+                            <span>Ajukan Pembiayaan</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#kontak" onclick="preselectForm('Simpanan MILIK KU')"
+                           class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-base backdrop-blur-sm transition-all">
+                            <i data-lucide="piggy-bank" class="w-5 h-5 text-cyan-300"></i>
+                            <span>Buka Simpanan MILIK KU</span>
+                        </a>
+                    </div>
+
+                    <!-- Bar Statistik Horizontal -->
+                    <div class="pt-6 border-t border-white/15 grid grid-cols-3 gap-4 sm:gap-8">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-cyan-300">375+</p>
+                            <p class="text-xs sm:text-sm text-sky-200 font-medium mt-0.5">Anggota Aktif</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">Rp 1,37 M</p>
+                            <p class="text-xs sm:text-sm text-sky-200 font-medium mt-0.5">Total Aset</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-cyan-300">Akad Syariah</p>
+                            <p class="text-xs sm:text-sm text-sky-200 font-medium mt-0.5">Terpercaya &amp; Amanah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kanan (5 Kolom): Kartu Ikhtisar Kinerja & Keunggulan -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-5 mb-6 gap-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-cyan-300 font-bold">Ikhtisar Kinerja</p>
+                                <h3 class="text-xl font-bold text-white mt-0.5">BMT IKTASA Cirebon</h3>
+                                <p class="text-xs text-sky-200 mt-0.5">Ikhtiar Tata Syariah Amanah</p>
+                            </div>
+                            <img src="Gemini_Generated_Image_2.png"
+                                 onerror="if(!this.dataset.f1){this.dataset.f1='1';this.src='image_a0ea86.png';}else if(!this.dataset.f2){this.dataset.f2='1';this.src='Gemini_Generated_Image.png';}"
+                                 alt="Logo Resmi BMT IKTASA" class="w-16 h-16 object-contain bg-transparent shrink-0">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-iktasa-950/60 border border-sky-700/50 rounded-2xl p-4">
+                                <div class="flex items-center gap-2 text-cyan-300 mb-1">
+                                    <i data-lucide="users" class="w-4 h-4"></i>
+                                    <span class="text-xs font-medium text-sky-200">Anggota Aktif</span>
+                                </div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-white">375+</p>
+                                <p class="text-xs text-sky-300 mt-1">Keluarga &amp; UMKM Cirebon</p>
+                            </div>
+
+                            <div class="bg-iktasa-950/60 border border-sky-700/50 rounded-2xl p-4">
+                                <div class="flex items-center gap-2 text-cyan-300 mb-1">
+                                    <i data-lucide="landmark" class="w-4 h-4"></i>
+                                    <span class="text-xs font-medium text-sky-200">Total Aset</span>
+                                </div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-cyan-300">Rp 1,37 M</p>
+                                <p class="text-xs text-sky-300 mt-1">Dikelola amanah &amp; sehat</p>
+                            </div>
+
+                            <div class="bg-iktasa-950/60 border border-sky-700/50 rounded-2xl p-4">
+                                <div class="flex items-center gap-2 text-cyan-300 mb-1">
+                                    <i data-lucide="wallet" class="w-4 h-4"></i>
+                                    <span class="text-xs font-medium text-sky-200">Simpanan MILIK KU</span>
+                                </div>
+                                <p class="text-2xl sm:text-3xl font-extrabold text-white">Rp 10 Rb</p>
+                                <p class="text-xs text-sky-300 mt-1">Setoran paling ringan</p>
+                            </div>
+
+                            <div class="bg-iktasa-950/60 border border-sky-700/50 rounded-2xl p-4">
+                                <div class="flex items-center gap-2 text-cyan-300 mb-1">
+                                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                    <span class="text-xs font-medium text-sky-200">Prinsip Akad</span>
+                                </div>
+                                <p class="text-xl sm:text-2xl font-extrabold text-white">Bebas Riba</p>
+                                <p class="text-xs text-sky-300 mt-1">Murabahah &amp; Mudharabah</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-tealbrand-500/25 to-iktasa-700/45 border border-cyan-300/35 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-full bg-cyan-300 text-iktasa-950 flex items-center justify-center font-extrabold shrink-0">
+                                    %
+                                </div>
+                                <div>
+                                    <p class="text-xs text-cyan-200 font-semibold">Kalkulator Pembiayaan Syariah</p>
+                                    <p class="text-sm font-bold text-white">Cek Estimasi Angsuran Bulanan</p>
+                                </div>
+                            </div>
+                            <a href="#simulasi" class="text-xs font-bold text-cyan-300 hover:text-white underline shrink-0">Hitung →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. TENTANG & KEUNGGULAN (GRID 4 KOLOM SEJAJAR) ==================== -->
+    <section id="tentang" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-sky-50 text-iktasa-800 border border-sky-200 text-xs font-bold uppercase tracking-wider mb-3">
+                    Tentang BMT IKTASA
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-iktasa-950 tracking-tight">
+                    Ikhtiar Tata Syariah Amanah untuk <span class="text-transparent bg-clip-text bg-gradient-to-r from-iktasa-700 to-tealbrand-600">Kemandirian Umat</span>
+                </h2>
+                <p class="mt-4 text-slate-600 font-body text-base sm:text-lg leading-relaxed">
+                    Berpusat di <strong>Plumbon, Kabupaten Cirebon</strong>, BMT IKTASA hadir sebagai mitra keuangan mikro syariah yang menjembatani kebutuhan simpanan amanah dan permodalan produktif bagi keluarga serta pelaku UMKM.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="group bg-slate-50 hover:bg-gradient-to-br hover:from-iktasa-900 hover:to-iktasa-800 rounded-3xl p-7 border border-slate-200/80 hover:border-iktasa-700 transition-all duration-300 shadow-soft hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-100 group-hover:bg-cyan-400 text-iktasa-800 group-hover:text-iktasa-950 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-iktasa-950 group-hover:text-white mb-3 transition-colors">
+                        100% Akad Syariah
+                    </h3>
+                    <p class="text-sm text-slate-600 group-hover:text-sky-100 font-body leading-relaxed transition-colors">
+                        Seluruh transaksi menggunakan akad syariah yang sah (Wadiah, Murabahah, Mudharabah, Musyarakah, Qardhul Hasan) bebas dari praktik riba.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-slate-50 hover:bg-gradient-to-br hover:from-iktasa-900 hover:to-iktasa-800 rounded-3xl p-7 border border-slate-200/80 hover:border-iktasa-700 transition-all duration-300 shadow-soft hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-100 group-hover:bg-cyan-400 text-tealbrand-700 group-hover:text-iktasa-950 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="award" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-iktasa-950 group-hover:text-white mb-3 transition-colors">
+                        Amanah &amp; Transparan
+                    </h3>
+                    <p class="text-sm text-slate-600 group-hover:text-sky-100 font-body leading-relaxed transition-colors">
+                        Dikelola secara profesional dengan pelaporan keuangan yang transparan dan dipercaya oleh 375+ anggota aktif dengan aset Rp 1,37 Miliar.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-slate-50 hover:bg-gradient-to-br hover:from-iktasa-900 hover:to-iktasa-800 rounded-3xl p-7 border border-slate-200/80 hover:border-iktasa-700 transition-all duration-300 shadow-soft hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-100 group-hover:bg-cyan-400 text-iktasa-800 group-hover:text-iktasa-950 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="coins" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-iktasa-950 group-hover:text-white mb-3 transition-colors">
+                        Setoran Sangat Ringan
+                    </h3>
+                    <p class="text-sm text-slate-600 group-hover:text-sky-100 font-body leading-relaxed transition-colors">
+                        Melalui produk Simpanan MILIK KU, masyarakat dapat mulai menabung dengan setoran ringan mulai dari Rp 10.000 tanpa biaya administrasi bulanan.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group bg-slate-50 hover:bg-gradient-to-br hover:from-iktasa-900 hover:to-iktasa-800 rounded-3xl p-7 border border-slate-200/80 hover:border-iktasa-700 transition-all duration-300 shadow-soft hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-100 group-hover:bg-cyan-400 text-tealbrand-700 group-hover:text-iktasa-950 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="map-pin" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-iktasa-950 group-hover:text-white mb-3 transition-colors">
+                        Dekat dengan UMKM Cirebon
+                    </h3>
+                    <p class="text-sm text-slate-600 group-hover:text-sky-100 font-body leading-relaxed transition-colors">
+                        Berlokasi strategis di Plumbon, Cirebon, kami siap memberikan pelayanan ramah, cepat, serta pendampingan bagi pelaku usaha lokal.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. KATALOG PRODUK & LAYANAN (TAB INTERAKTIF + GRID MULTI-KOLOM) ==================== -->
+    <section id="produk" class="py-20 lg:py-24 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-teal-50 text-tealbrand-700 border border-teal-200 text-xs font-bold uppercase tracking-wider mb-3">
+                    Katalog Produk &amp; Layanan
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-iktasa-950 tracking-tight">
+                    Solusi Keuangan Syariah Lengkap untuk Anda
+                </h2>
+                <p class="mt-4 text-slate-600 font-body text-base sm:text-lg">
+                    Pilih kategori layanan di bawah ini untuk melihat rincian produk Simpanan Syariah, Pembiayaan Usaha, maupun Layanan Baitul Maal &amp; ZISWAF.
+                </p>
+            </div>
+
+            <!-- Interactive Tab Switcher (3 Tabs) -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <button id="tab-btn-simpanan" onclick="switchProductTab('simpanan')" class="flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl text-sm sm:text-base font-bold transition-all bg-gradient-to-r from-iktasa-800 to-iktasa-600 text-white shadow-md">
+                        <i data-lucide="wallet" class="w-4 h-4 text-cyan-200"></i>
+                        <span>Produk Simpanan</span>
+                    </button>
+                    <button id="tab-btn-pembiayaan" onclick="switchProductTab('pembiayaan')" class="flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl text-sm sm:text-base font-bold transition-all text-slate-600 hover:text-iktasa-700">
+                        <i data-lucide="briefcase" class="w-4 h-4"></i>
+                        <span>Produk Pembiayaan</span>
+                    </button>
+                    <button id="tab-btn-ziswaf" onclick="switchProductTab('ziswaf')" class="flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl text-sm sm:text-base font-bold transition-all text-slate-600 hover:text-iktasa-700">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                        <span>Baitul Maal &amp; ZISWAF</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- TAB 1: PRODUK SIMPANAN (5 KARTU DALAM GRID 3 KOLOM SEJAJAR DI DESKTOP) -->
+            <div id="tab-content-simpanan" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 transition-all duration-300">
+                <!-- a. Simpanan MILIK KU -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-iktasa-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-sky-50 text-iktasa-700 text-xs font-bold">Akad Wadiah Yad Dhamanah</span>
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-iktasa-800 flex items-center justify-center">
+                                <i data-lucide="piggy-bank" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Simpanan MILIK KU</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Simpanan umum fleksibel yang dirancang khusus agar ringan dijangkau semua kalangan dengan kemudahan tarik dan setor kapan saja.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> <strong>Setoran paling ringan mulai Rp 10.000</strong></li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Bebas biaya admin bulanan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Tarik dan setor mudah kapan saja</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Simpanan MILIK KU')" class="w-full py-3.5 px-4 rounded-xl bg-sky-50 hover:bg-iktasa-800 text-iktasa-800 hover:text-white font-bold text-sm text-center transition-colors">
+                        Buka Simpanan MILIK KU
+                    </a>
+                </div>
+
+                <!-- b. Simpanan Berjangka / Deposito Syariah -->
+                <div class="bg-white rounded-3xl p-7 border-2 border-tealbrand-500 shadow-soft flex flex-col justify-between relative">
+                    <div class="absolute -top-3.5 right-6 px-3 py-0.5 rounded-full bg-gradient-to-r from-iktasa-700 to-tealbrand-500 text-white text-[11px] font-extrabold uppercase tracking-wider shadow-sm">
+                        Investasi Syariah
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-teal-50 text-tealbrand-700 text-xs font-bold">Akad Mudharabah Mutlaqah</span>
+                            <div class="w-11 h-11 rounded-xl bg-teal-100 text-tealbrand-700 flex items-center justify-center">
+                                <i data-lucide="gem" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Simpanan Berjangka / Deposito Syariah</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Investasi syariah akad Mudharabah Mutlaqah dengan pilihan jangka waktu <strong>3, 6, dan 12 bulan</strong> serta bagi hasil kompetitif.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Pilihan jangka waktu: <strong>3, 6, dan 12 Bulan</strong></li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Bagi hasil adil &amp; kompetitif tiap bulan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Dapat dijadikan agunan pembiayaan</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Simpanan Berjangka / Deposito Syariah')" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-iktasa-800 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white font-bold text-sm text-center shadow-sm transition-all">
+                        Mulai Investasi Deposito
+                    </a>
+                </div>
+
+                <!-- c. Simpanan Pendidikan -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-iktasa-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-sky-50 text-iktasa-700 text-xs font-bold">Akad Mudharabah</span>
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-iktasa-800 flex items-center justify-center">
+                                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Simpanan Pendidikan</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Perencanaan dana pendidikan buah hati dari tingkat dasar hingga perguruan tinggi secara terencana, amanah, dan penuh berkah.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Setoran terencana sesuai jenjang sekolah</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Mendapatkan nisbah bagi hasil bulanan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Bebas biaya administrasi bulanan</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Simpanan Pendidikan')" class="w-full py-3.5 px-4 rounded-xl bg-sky-50 hover:bg-iktasa-800 text-iktasa-800 hover:text-white font-bold text-sm text-center transition-colors">
+                        Rencanakan Pendidikan
+                    </a>
+                </div>
+
+                <!-- d. Simpanan Qurban -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-iktasa-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-sky-50 text-iktasa-700 text-xs font-bold">Akad Mudharabah</span>
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-iktasa-800 flex items-center justify-center">
+                                <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Simpanan Qurban</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Tabungan khusus persiapan ibadah Qurban Idul Adha yang terpisah dari program lainnya agar niat berkurban setiap tahun lebih mudah terwujud.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Setoran ringan bertahap tiap bulan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Dana terjaga khusus hingga Idul Adha</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Dapat dibantu penyediaan hewan qurban</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Simpanan Qurban')" class="w-full py-3.5 px-4 rounded-xl bg-sky-50 hover:bg-iktasa-800 text-iktasa-800 hover:text-white font-bold text-sm text-center transition-colors">
+                        Buka Simpanan Qurban
+                    </a>
+                </div>
+
+                <!-- e. Simpanan Haji & Umroh (Kategori Tersendiri) -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-iktasa-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-teal-50 text-tealbrand-700 text-xs font-bold">Akad Mudharabah Ibadah</span>
+                            <div class="w-11 h-11 rounded-xl bg-teal-100 text-tealbrand-700 flex items-center justify-center">
+                                <i data-lucide="compass" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Simpanan Haji &amp; Umroh</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Kategori tabungan khusus untuk membantu mewujudkan niat suci menunaikan ibadah Haji maupun Umroh ke Baitullah secara terencana dan amanah.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Setoran terencana sesuai target keberangkatan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Mendapatkan nisbah bagi hasil bulanan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Pendampingan pendaftaran porsi Haji &amp; Umroh</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Simpanan Haji & Umroh')" class="w-full py-3.5 px-4 rounded-xl bg-teal-50 hover:bg-tealbrand-600 text-tealbrand-700 hover:text-white font-bold text-sm text-center transition-colors">
+                        Buka Simpanan Haji &amp; Umroh
+                    </a>
+                </div>
+            </div>
+
+            <!-- TAB 2: PRODUK PEMBIAYAAN (GRID 3 KOLOM SEJAJAR DI DESKTOP) -->
+            <div id="tab-content-pembiayaan" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 transition-all duration-300">
+                <!-- Pembiayaan 1: Murabahah -->
+                <div class="bg-white rounded-3xl p-7 border-2 border-iktasa-600 shadow-soft flex flex-col justify-between relative">
+                    <div class="absolute -top-3.5 right-5 px-3 py-0.5 rounded-full bg-gradient-to-r from-iktasa-800 to-tealbrand-600 text-white text-[10px] font-bold uppercase tracking-wider">
+                        Paling Diminati
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-iktasa-800 text-xs font-bold">Akad Murabahah</span>
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-iktasa-800 flex items-center justify-center">
+                                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Murabahah (Jual Beli)</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Pembiayaan pengadaan barang modal usaha, kendaraan, maupun kebutuhan produktif dengan harga pokok dan margin yang disepakati di awal.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Angsuran tetap hingga lunas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Margin transparan sesuai tenor</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Tenor 6 s.d 36 bulan</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Pembiayaan Murabahah (Jual Beli / Modal Usaha & Barang)')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-iktasa-800 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white font-bold text-sm text-center shadow-sm transition-all">
+                        Ajukan Murabahah
+                    </a>
+                </div>
+
+                <!-- Pembiayaan 2: Mudharabah -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-tealbrand-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-tealbrand-700 text-xs font-bold">Akad Mudharabah</span>
+                            <div class="w-11 h-11 rounded-xl bg-teal-100 text-tealbrand-700 flex items-center justify-center">
+                                <i data-lucide="trending-up" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Pembiayaan Mudharabah (Modal Usaha Penuh)</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Pembiayaan modal usaha penuh dari BMT IKTASA untuk pelaku usaha produktif dengan pembagian keuntungan berdasarkan nisbah yang adil.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Nisbah bagi hasil disepakati bersama</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Cocok untuk ekspansi usaha UMKM</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Pendampingan pengelolaan usaha</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Pembiayaan Mudharabah (Bagi Hasil Usaha)')" class="w-full py-3 px-4 rounded-xl bg-teal-50 hover:bg-tealbrand-600 text-tealbrand-700 hover:text-white font-bold text-sm text-center transition-colors">
+                        Ajukan Mudharabah
+                    </a>
+                </div>
+
+                <!-- Pembiayaan 3: Musyarakah -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-iktasa-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-iktasa-800 text-xs font-bold">Akad Musyarakah</span>
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-iktasa-800 flex items-center justify-center">
+                                <i data-lucide="handshake" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Pembiayaan Musyarakah (Kemitraan Usaha)</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Kerja sama penyertaan modal bersama antara BMT IKTASA dan anggota untuk menjalankan atau memperbesar proyek usaha halal.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Kemitraan modal yang adil &amp; transparan</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Porsi bagi hasil proporsional</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Mendukung pertumbuhan bisnis lokal</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Pembiayaan Musyarakah (Kemitraan Modal)')" class="w-full py-3 px-4 rounded-xl bg-sky-50 hover:bg-iktasa-800 text-iktasa-800 hover:text-white font-bold text-sm text-center transition-colors">
+                        Ajukan Musyarakah
+                    </a>
+                </div>
+
+                <!-- Pembiayaan 4: Qardhul Hasan -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-soft flex flex-col justify-between hover:border-tealbrand-400 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-tealbrand-700 text-xs font-bold">Akad Qardhul Hasan</span>
+                            <div class="w-11 h-11 rounded-xl bg-teal-100 text-tealbrand-700 flex items-center justify-center">
+                                <i data-lucide="hand-coins" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-iktasa-950 mb-2">Pembiayaan Qardhul Hasan (Dana Kebajikan)</h3>
+                        <p class="text-sm text-slate-600 font-body mb-5 leading-relaxed">
+                            Pinjaman dana kebajikan tanpa tambahan margin bagi pelaku usaha mikro prasejahtera maupun kebutuhan darurat sosial yang mendesak.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Pengembalian hanya sebesar pokok</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Membantu membebaskan dari rentenir</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-tealbrand-600 shrink-0"></i> Pemberdayaan ekonomi mustahik</li>
+                        </ul>
+                    </div>
+                    <a href="#kontak" onclick="preselectForm('Pembiayaan Qardhul Hasan (Pinjaman Kebajikan)')" class="w-full py-3 px-4 rounded-xl bg-teal-50 hover:bg-tealbrand-600 text-tealbrand-700 hover:text-white font-bold text-sm text-center transition-colors">
+                        Ajukan Qardhul Hasan
+                    </a>
+                </div>
+            </div>
+
+            <!-- TAB 3: LAYANAN BAITUL MAAL & ZISWAF (GRID 2 KOLOM SEJAJAR DI DESKTOP) -->
+            <div id="tab-content-ziswaf" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 transition-all duration-300">
+                <!-- Kiri: Program Penyaluran ZISWAF -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-soft space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3.5 py-1 rounded-full bg-teal-50 text-tealbrand-700 border border-teal-200 text-xs font-bold uppercase tracking-wider">
+                            Divisi Baitul Maal
+                        </span>
+                        <div class="w-11 h-11 rounded-xl bg-teal-100 text-tealbrand-700 flex items-center justify-center">
+                            <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-extrabold text-iktasa-950">Penyaluran Zakat, Infak, Sedekah &amp; Wakaf</h3>
+                        <p class="text-sm text-slate-600 font-body mt-2 leading-relaxed">
+                            BMT IKTASA mengelola dana sosial umat secara amanah dan tepat sasaran untuk pemberdayaan masyarakat sekitar Plumbon dan Cirebon:
+                        </p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <h4 class="font-bold text-iktasa-900 mb-1">Zakat Maal &amp; Fitrah</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Penyaluran zakat kepada 8 golongan asnaf yang berhak menerimanya secara transparan.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <h4 class="font-bold text-iktasa-900 mb-1">Infak &amp; Sedekah</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Santunan yatim piatu, dhuafa, layanan sosial, serta bantuan kesehatan masyarakat.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <h4 class="font-bold text-iktasa-900 mb-1">Wakaf Tunai Produktif</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Pengelolaan wakaf uang untuk pemberdayaan sarana ibadah, pendidikan, dan UMKM.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                            <h4 class="font-bold text-iktasa-900 mb-1">Modal Bergulir Dhuafa</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">Dukungan permodalan tanpa margin bagi pedagang kecil agar mandiri secara ekonomi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kanan: Kartu Rekening Resmi BMT IKHTIAR TATA SYARIAH AMANAH -->
+                <div class="bg-gradient-to-br from-iktasa-950 via-iktasa-900 to-tealbrand-700 text-white rounded-3xl p-8 shadow-xl flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3.5 py-1 rounded-full bg-white/15 text-cyan-200 text-xs font-bold uppercase tracking-wider">
+                                Rekening Resmi BMT IKTASA
+                            </span>
+                            <i data-lucide="landmark" class="w-6 h-6 text-cyan-300"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold">Transfer Simpanan &amp; Penyaluran ZISWAF</h3>
+                        <p class="text-sm text-sky-100/90 font-body leading-relaxed">
+                            Gunakan rekening resmi di bawah ini untuk setoran simpanan, investasi deposito syariah, pembayaran angsuran, maupun penyaluran ZISWAF:
+                        </p>
+
+                        <!-- Box Rekening Resmi dengan Tombol Salin Sekali Klik -->
+                        <div class="bg-white text-slate-900 rounded-2xl p-5 shadow-lg mt-4">
+                            <p class="text-xs font-bold uppercase tracking-wider text-iktasa-700">Atas Nama Rekening</p>
+                            <p class="text-base sm:text-lg font-extrabold text-iktasa-950 mt-0.5">
+                                BMT IKHTIAR TATA SYARIAH AMANAH
+                            </p>
+
+                            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="text-xs text-slate-500 font-medium">Nomor Rekening</p>
+                                    <p class="text-2xl sm:text-3xl font-extrabold text-iktasa-900 tracking-wider">7371570227</p>
+                                </div>
+                                <button type="button" onclick="copyAccountNumber('copy-btn-tab')" id="copy-btn-tab"
+                                    class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-iktasa-800 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white text-xs sm:text-sm font-bold shadow-md transition-all shrink-0">
+                                    <i data-lucide="copy" class="w-4 h-4"></i>
+                                    <span class="copy-label">Salin Nomor Rekening</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <p class="text-xs text-sky-200">Setelah transfer, silakan konfirmasi bukti transaksi ke Admin Layanan.</p>
+                        <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA,%20saya%20ingin%20mengirimkan%20konfirmasi%20transfer%20ke%20rekening%20BMT%20IKHTIAR%20TATA%20SYARIAH%20AMANAH%20(7371570227)." target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-300 hover:bg-cyan-200 text-iktasa-950 font-bold text-xs sm:text-sm transition-colors shrink-0">
+                            <span>Konfirmasi ke Admin</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. KALKULATOR SIMULASI PEMBIAYAAN INTERAKTIF (2 KOLOM SEJAJAR) ==================== -->
+    <section id="simulasi" class="py-20 lg:py-24 bg-white">
+    <!-- ==================== 5. KALKULATOR SIMULASI PEMBIAYAAN REAL-TIME & FORMULIR PENGAJUAN (2 KOLOM SEJAJAR) ==================== -->
+    <section id="simulasi" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-sky-50 text-iktasa-800 border border-sky-200 text-xs font-bold uppercase tracking-wider mb-3">
+                    Simulasi &amp; Pengajuan Online
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-iktasa-950 tracking-tight">
+                    Kalkulator Simulasi Pembiayaan &amp; Pengajuan Syariah
+                </h2>
+                <p class="mt-4 text-slate-600 font-body text-base sm:text-lg">
+                    Hitung estimasi angsuran bulanan, total margin, dan total pengembalian secara real-time di kolom kiri, lalu kirim pengajuan langsung ke Admin BMT IKTASA melalui formulir di kolom kanan.
+                </p>
+            </div>
+
+            <!-- Grid 2 Kolom Sejajar di Desktop (lg:grid-cols-12) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                <!-- KOLOM KIRI (7 Kolom): Kalkulator Simulasi Pembiayaan Real-Time -->
+                <div class="lg:col-span-7 bg-gradient-to-br from-iktasa-950 via-iktasa-900 to-tealbrand-700 rounded-3xl p-6 sm:p-8 lg:p-9 shadow-2xl text-white space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Kalkulator Real-Time</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">Simulasi Pembiayaan Syariah</h3>
+                        </div>
+                        <span id="sim-margin-badge" class="px-3.5 py-1.5 rounded-full bg-cyan-300 text-iktasa-950 text-xs font-extrabold">
+                            Margin 2% / bulan
+                        </span>
+                    </div>
+
+                    <!-- 1. Pilih Jenis Akad -->
+                    <div>
+                        <label class="block text-xs sm:text-sm font-semibold text-sky-100 mb-2.5">
+                            1. Pilih Jenis Akad Pembiayaan
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                            <button type="button" onclick="setSimAkad('Murabahah (Jual Beli)')" data-akad="Murabahah (Jual Beli)"
+                                class="akad-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-cyan-300 bg-cyan-300 text-iktasa-950 transition-all text-center">
+                                Murabahah (Jual Beli)
+                            </button>
+                            <button type="button" onclick="setSimAkad('Mudharabah (Modal Usaha Penuh)')" data-akad="Mudharabah (Modal Usaha Penuh)"
+                                class="akad-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all text-center">
+                                Mudharabah (Modal Penuh)
+                            </button>
+                            <button type="button" onclick="setSimAkad('Musyarakah (Kemitraan Usaha)')" data-akad="Musyarakah (Kemitraan Usaha)"
+                                class="akad-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all text-center">
+                                Musyarakah (Kemitraan)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 2. Plafon Pembiayaan (Slider + Input Manual Rp 1 Juta - Rp 100 Juta) -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label for="sim-nominal-range" class="text-xs sm:text-sm font-semibold text-sky-100">
+                                2. Plafon Pengajuan Pembiayaan
+                            </label>
+                            <span id="sim-nominal-display" class="text-lg sm:text-2xl font-extrabold text-cyan-300">
+                                Rp 15.000.000
+                            </span>
+                        </div>
+                        <input id="sim-nominal-range" type="range" min="1000000" max="100000000" step="1000000" value="15000000"
+                            class="w-full h-2.5 bg-iktasa-950 rounded-lg appearance-none cursor-pointer accent-cyan-300">
+                        <div class="flex justify-between text-[11px] text-sky-200 mt-1.5">
+                            <span>Rp 1.000.000</span>
+                            <span>Rp 50.000.000</span>
+                            <span>Rp 100.000.000</span>
+                        </div>
+
+                        <div class="mt-3.5">
+                            <label for="sim-nominal-input" class="block text-xs font-medium text-sky-200 mb-1.5">
+                                Atau ketik nominal plafon secara manual (Rp 1.000.000 – Rp 100.000.000):
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-cyan-300 font-bold text-sm">Rp</span>
+                                <input id="sim-nominal-input" type="number" min="1000000" max="100000000" step="500000" value="15000000"
+                                    class="w-full pl-11 pr-4 py-2.5 rounded-xl bg-iktasa-950/70 border border-sky-600 text-white font-bold text-sm focus:outline-none focus:border-cyan-300">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Pilihan Tenor dengan Margin Otomatis -->
+                    <div>
+                        <label class="block text-xs sm:text-sm font-semibold text-sky-100 mb-2.5">
+                            3. Pilih Jangka Waktu (Tenor)
+                        </label>
+                        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2" id="tenor-buttons">
+                            <button type="button" onclick="setTenor(6)" data-tenor="6" class="tenor-btn py-2.5 px-2 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all">
+                                6 Bulan
+                                <span class="block text-[10px] font-normal opacity-80">Margin 2%/bln</span>
+                            </button>
+                            <button type="button" onclick="setTenor(12)" data-tenor="12" class="tenor-btn py-2.5 px-2 rounded-xl text-xs font-bold border border-cyan-300 bg-cyan-300 text-iktasa-950 transition-all">
+                                12 Bulan
+                                <span class="block text-[10px] font-semibold">Margin 2%/bln</span>
+                            </button>
+                            <button type="button" onclick="setTenor(18)" data-tenor="18" class="tenor-btn py-2.5 px-2 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all">
+                                18 Bulan
+                                <span class="block text-[10px] font-normal opacity-80">Margin 1,9%/bln</span>
+                            </button>
+                            <button type="button" onclick="setTenor(24)" data-tenor="24" class="tenor-btn py-2.5 px-2 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all">
+                                24 Bulan
+                                <span class="block text-[10px] font-normal opacity-80">Margin 1,75%/bln</span>
+                            </button>
+                            <button type="button" onclick="setTenor(36)" data-tenor="36" class="tenor-btn py-2.5 px-2 rounded-xl text-xs font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all col-span-2 sm:col-span-1">
+                                36 Bulan
+                                <span class="block text-[10px] font-normal opacity-80">Margin 1,5%/bln</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Box Hasil Rincian Real-Time -->
+                    <div class="bg-white text-slate-800 rounded-2xl p-5 sm:p-6 shadow-lg">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100">
+                            <div>
+                                <p class="text-xs font-medium text-slate-500">Estimasi Angsuran per Bulan</p>
+                                <p id="sim-total-monthly" class="text-2xl sm:text-3xl font-extrabold text-iktasa-900 mt-0.5">
+                                    Rp 1.550.000
+                                </p>
+                            </div>
+                            <span id="sim-akad-badge" class="px-3 py-1 rounded-full bg-sky-100 text-iktasa-800 text-xs font-bold">
+                                Murabahah (Jual Beli)
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-xs sm:text-sm mb-5">
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-500">Plafon Pembiayaan</span>
+                                <span id="sim-detail-plafon" class="font-bold text-slate-800">Rp 15.000.000</span>
+                            </div>
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-500">Tenor &amp; Margin</span>
+                                <span id="sim-detail-tenor" class="font-bold text-tealbrand-700">12 Bln (2%/bln)</span>
+                            </div>
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-500">Pokok / Bulan</span>
+                                <span id="sim-detail-pokok" class="font-bold text-slate-800">Rp 1.250.000</span>
+                            </div>
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-500">Margin / Bulan</span>
+                                <span id="sim-detail-margin" class="font-bold text-slate-800">Rp 300.000</span>
+                            </div>
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-500">Total Margin</span>
+                                <span id="sim-detail-total-margin" class="font-bold text-slate-800">Rp 3.600.000</span>
+                            </div>
+                            <div class="flex justify-between py-1 border-b border-slate-100">
+                                <span class="text-slate-700 font-semibold">Total Pengembalian</span>
+                                <span id="sim-detail-total" class="font-extrabold text-iktasa-800">Rp 18.600.000</span>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="applyFromSimulator()"
+                            class="w-full flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-gradient-to-r from-iktasa-800 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white font-bold text-sm shadow-md transition-all">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-cyan-200"></i>
+                            <span>Gunakan Hasil Simulasi Ini</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- KOLOM KANAN (5 Kolom): Formulir Pengajuan / Konsultasi Online -->
+                <div id="formulir-pengajuan" class="lg:col-span-5 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-soft">
+                    <div class="mb-6">
+                        <span class="inline-block px-3 py-1 rounded-full bg-teal-50 text-tealbrand-700 border border-teal-200 text-xs font-bold uppercase tracking-wider mb-2">
+                            Pengajuan &amp; Konsultasi Online
+                        </span>
+                        <h3 class="text-2xl font-extrabold text-iktasa-950">Formulir Layanan BMT IKTASA</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed">
+                            Lengkapi data di bawah ini, pengajuan Anda akan otomatis terformat untuk dikirim langsung ke WhatsApp Admin BMT IKTASA.
+                        </p>
+                    </div>
+
+                    <form id="application-form" class="space-y-4">
+                        <div>
+                            <label for="full-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap *</label>
+                            <input type="text" id="full-name" required placeholder="Masukkan nama lengkap Anda"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-iktasa-600 focus:ring-2 focus:ring-iktasa-600/20 text-sm">
+                        </div>
+
+                        <div>
+                            <label for="service-type" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Pilih Produk / Layanan *</label>
+                            <select id="service-type" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-iktasa-600 focus:ring-2 focus:ring-iktasa-600/20 text-sm">
+                                <optgroup label="Produk Simpanan">
+                                    <option value="Simpanan MILIK KU">Simpanan MILIK KU (Mulai Rp 10.000)</option>
+                                    <option value="Simpanan Berjangka / Deposito Syariah">Simpanan Berjangka / Deposito (3, 6, 12 Bulan)</option>
+                                    <option value="Simpanan Pendidikan">Simpanan Pendidikan</option>
+                                    <option value="Simpanan Qurban">Simpanan Qurban</option>
+                                    <option value="Simpanan Haji & Umroh">Simpanan Haji &amp; Umroh</option>
+                                </optgroup>
+                                <optgroup label="Produk Pembiayaan">
+                                    <option value="Pembiayaan Murabahah (Modal Usaha & Barang)" selected>Pembiayaan Murabahah (Jual Beli)</option>
+                                    <option value="Pembiayaan Mudharabah (Bagi Hasil Usaha)">Pembiayaan Mudharabah (Modal Usaha Penuh)</option>
+                                    <option value="Pembiayaan Musyarakah (Kemitraan Modal)">Pembiayaan Musyarakah (Kemitraan Usaha)</option>
+                                    <option value="Pembiayaan Qardhul Hasan (Pinjaman Kebajikan)">Pembiayaan Qardhul Hasan (Dana Kebajikan)</option>
+                                </optgroup>
+                                <optgroup label="Baitul Maal & ZISWAF">
+                                    <option value="Penyaluran ZISWAF / Konfirmasi Transfer">Penyaluran ZISWAF / Konfirmasi Transfer</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="estimated-amount" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nominal Rencana (Rp)</label>
+                            <input type="text" id="estimated-amount" placeholder="Contoh: Rp 15.000.000"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-iktasa-600 focus:ring-2 focus:ring-iktasa-600/20 text-sm">
+                        </div>
+
+                        <div>
+                            <label for="address-note" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Domisili / Rincian Simulasi</label>
+                            <textarea id="address-note" rows="4" placeholder="Tuliskan domisili Anda (misal: Plumbon, Cirebon) atau klik 'Gunakan Hasil Simulasi Ini' di sebelah kiri..."
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-iktasa-600 focus:ring-2 focus:ring-iktasa-600/20 text-sm"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-iktasa-800 via-iktasa-600 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                            <span>Kirim Pengajuan ke WhatsApp Admin</span>
+                            <i data-lucide="send" class="w-4 h-4 text-cyan-200"></i>
+                        </button>
+                    </form>
+
+                    <!-- Confirmation Box -->
+                    <div id="form-feedback-box" class="hidden mt-5 p-4 rounded-2xl bg-sky-50 border border-sky-300 text-iktasa-950">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-tealbrand-600 shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Jazakumullah Khairan! Pengajuan Siap Dikirim.</h4>
+                                <p id="form-feedback-text" class="text-xs text-iktasa-800 mt-1 leading-relaxed"></p>
+                                <div class="mt-2.5">
+                                    <a id="wa-direct-link" href="https://wa.me/6287817163019" target="_blank" rel="noopener noreferrer"
+                                       class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-gradient-to-r from-iktasa-800 to-tealbrand-600 text-white text-xs font-bold">
+                                        <span>Chat Admin Layanan</span>
+                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. KANTOR PUSAT, REKENING RESMI & KONTAK ADMIN ==================== -->
+    <section id="kontak" class="py-20 lg:py-24 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-sky-100 text-iktasa-800 text-xs font-bold uppercase tracking-wider mb-3">
+                    Kantor Pusat &amp; Layanan
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-iktasa-950 tracking-tight">
+                    Kunjungi &amp; Hubungi Kantor BMT IKTASA
+                </h2>
+                <p class="text-slate-600 font-body text-base mt-3 leading-relaxed">
+                    Kami siap melayani kebutuhan simpanan, investasi deposito syariah, pembiayaan UMKM, maupun konsultasi keuangan syariah Anda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Kartu 1: Alamat Kantor Pusat -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-sky-50 text-iktasa-800 flex items-center justify-center mb-5">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-bold text-iktasa-950 text-lg mb-2">Alamat Kantor Pusat</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Ruko perum Tirta, Jl. Raya Plumbon - Palimanan No.Km.11, Gombang, Plumbon, Cirebon, West Java 45155
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-100">
+                        <a href="https://maps.google.com/?q=Ruko+perum+Tirta,+Jl.+Raya+Plumbon+-+Palimanan+No.Km.11,+Gombang,+Plumbon,+Cirebon,+West+Java+45155" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm font-bold text-iktasa-700 hover:text-tealbrand-600">
+                            <span>Buka di Google Maps</span>
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kartu 2: Rekening Resmi BMT IKHTIAR TATA SYARIAH AMANAH -->
+                <div class="bg-white p-7 rounded-3xl border border-sky-200 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-tealbrand-700 flex items-center justify-center">
+                                <i data-lucide="landmark" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-sky-50 text-iktasa-800 text-xs font-bold">Rekening Resmi</span>
+                        </div>
+                        <h3 class="font-bold text-iktasa-950 text-base mb-1">BMT IKHTIAR TATA SYARIAH AMANAH</h3>
+                        <p class="text-xs text-slate-500 mb-4">Setoran Simpanan, Angsuran &amp; Penyaluran ZISWAF</p>
+                        <div class="flex items-center justify-between gap-2 bg-slate-50 px-4 py-3 rounded-xl border border-slate-200">
+                            <span class="text-xl font-extrabold text-iktasa-900 tracking-wider">7371570227</span>
+                            <button type="button" onclick="copyAccountNumber('copy-btn-contact')" id="copy-btn-contact"
+                                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-iktasa-800 hover:bg-iktasa-900 text-white text-xs font-bold transition-colors shrink-0">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span class="copy-label">Salin</span>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 pt-4 mt-4 border-t border-slate-100">
+                        Pastikan nama penerima tertera <strong>BMT IKHTIAR TATA SYARIAH AMANAH</strong>.
+                    </p>
+                </div>
+
+                <!-- Kartu 3: Jam Operasional & Chat Admin Layanan (Tanpa Menampilkan Digit Nomor WA) -->
+                <div class="bg-gradient-to-br from-iktasa-950 via-iktasa-900 to-tealbrand-700 text-white p-7 rounded-3xl shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-white/15 text-cyan-300 flex items-center justify-center mb-5">
+                            <i data-lucide="clock" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-bold text-white text-lg mb-2">Jam Operasional &amp; Admin</h3>
+                        <p class="text-sm text-sky-100/90">Senin – Jumat: 08.00 – 16.00 WIB</p>
+                        <p class="text-sm text-sky-100/90 mt-1">Sabtu: 08.00 – 12.00 WIB</p>
+                        <p class="text-xs text-cyan-200 mt-3">Layanan konsultasi daring siap membantu pertanyaan seputar produk simpanan maupun pembiayaan.</p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-white/15">
+                        <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA%20(Ikhtiar%20Tata%20Syariah%20Amanah),%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20simpanan/pembiayaan%20syariah." target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-cyan-300 hover:bg-cyan-200 text-iktasa-950 font-extrabold text-sm shadow-md transition-all">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Hubungi Admin BMT IKTASA</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER 4 KOLOM SEJAJAR DI DESKTOP ==================== -->
+    <footer class="bg-iktasa-950 text-sky-100 pt-16 pb-10 border-t border-iktasa-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-iktasa-800/80">
+                <!-- Kolom 1: Logo Asli & Identitas -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="Gemini_Generated_Image_2.png"
+                             onerror="if(!this.dataset.f1){this.dataset.f1='1';this.src='image_a0ea86.png';}else if(!this.dataset.f2){this.dataset.f2='1';this.src='Gemini_Generated_Image.png';}"
+                             alt="Logo BMT IKTASA" class="w-12 h-12 object-contain bg-transparent shrink-0">
+                        <div>
+                            <span class="block text-xl font-extrabold text-white tracking-tight">BMT <span class="text-cyan-300">IKTASA</span></span>
+                            <span class="block text-xs text-sky-300 font-semibold">Ikhtiar Tata Syariah Amanah</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-sky-200/80 font-body leading-relaxed">
+                        Lembaga keuangan mikro syariah yang berkhidmat membangun kemandirian ekonomi umat melalui layanan simpanan ringan, deposito syariah, dan pembiayaan bebas riba.
+                    </p>
+                </div>
+
+                <!-- Kolom 2: Navigasi Cepat -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Navigasi Cepat</h4>
+                    <ul class="space-y-2.5 text-sm text-sky-200/90">
+                        <li><a href="#beranda" class="hover:text-cyan-300 transition-colors">Beranda</a></li>
+                        <li><a href="#tentang" class="hover:text-cyan-300 transition-colors">Tentang BMT IKTASA</a></li>
+                        <li><a href="#produk" onclick="switchProductTab('simpanan')" class="hover:text-cyan-300 transition-colors">Produk Simpanan</a></li>
+                        <li><a href="#produk" onclick="switchProductTab('pembiayaan')" class="hover:text-cyan-300 transition-colors">Produk Pembiayaan</a></li>
+                        <li><a href="#produk" onclick="switchProductTab('ziswaf')" class="hover:text-cyan-300 transition-colors">Baitul Maal &amp; ZISWAF</a></li>
+                        <li><a href="#simulasi" class="hover:text-cyan-300 transition-colors">Simulasi Pembiayaan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Produk Unggulan -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Produk Unggulan</h4>
+                    <ul class="space-y-2.5 text-sm text-sky-200/90">
+                        <li>Simpanan MILIK KU (Mulai Rp 10.000)</li>
+                        <li>Deposito Syariah (3, 6, 12 Bulan)</li>
+                        <li>Simpanan Pendidikan</li>
+                        <li>Simpanan Qurban</li>
+                        <li>Simpanan Haji &amp; Umroh</li>
+                        <li>Pembiayaan Murabahah &amp; Mudharabah</li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Alamat Lengkap & Kontak Admin -->
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Kantor Pusat Cirebon</h4>
+                    <p class="text-xs sm:text-sm text-sky-200/85 leading-relaxed">
+                        Ruko perum Tirta, Jl. Raya Plumbon - Palimanan No.Km.11, Gombang, Plumbon, Cirebon, West Java 45155
+                    </p>
+                    <div class="pt-1 flex flex-col gap-2.5">
+                        <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA%20(Ikhtiar%20Tata%20Syariah%20Amanah),%20saya%20ingin%20berkonsultasi." target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-iktasa-700 to-tealbrand-600 hover:from-iktasa-600 hover:to-tealbrand-500 text-white text-xs font-bold shadow-md transition-all">
+                            <i data-lucide="message-circle" class="w-4 h-4 text-cyan-200"></i>
+                            <span>Konsultasi Admin Layanan</span>
+                        </a>
+                        <a href="https://maps.google.com/?q=Ruko+perum+Tirta,+Jl.+Raya+Plumbon+-+Palimanan+No.Km.11,+Gombang,+Plumbon,+Cirebon,+West+Java+45155" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-iktasa-900 border border-sky-700/80 text-sky-200 hover:text-cyan-300 text-xs font-semibold transition-colors">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            <span>Lihat Peta Lokasi</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-sky-300/80">
+                <p>&copy; 2026 BMT IKTASA — Ikhtiar Tata Syariah Amanah. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p>Amanah • Transparan • Bebas Riba</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Tanpa Menampilkan Digit Nomor WA) -->
+    <a href="https://wa.me/6287817163019?text=Assalamu'alaikum%20Admin%20BMT%20IKTASA%20(Ikhtiar%20Tata%20Syariah%20Amanah),%20saya%20ingin%20bertanya%20tentang%20layanan%20BMT%20IKTASA." target="_blank" rel="noopener noreferrer"
+        aria-label="Konsultasi Admin BMT IKTASA"
+        class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 px-4 py-3 rounded-full bg-gradient-to-r from-iktasa-800 to-tealbrand-600 hover:from-iktasa-900 hover:to-tealbrand-700 text-white font-bold text-sm shadow-2xl border-2 border-white transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-5 h-5 text-cyan-200"></i>
+        <span class="hidden sm:inline">Konsultasi Admin</span>
+    </a>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Nomor WhatsApp Admin (Disembunyikan dari teks tampilan UI)
+        const ADMIN_WA_NUMBER = '6287817163019';
+
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Product Tabs Switcher (Simpanan, Pembiayaan, Baitul Maal & ZISWAF)
+        function switchProductTab(tab) {
+            const tabs = ['simpanan', 'pembiayaan', 'ziswaf'];
+            tabs.forEach(item => {
+                const btn = document.getElementById('tab-btn-' + item);
+                const content = document.getElementById('tab-content-' + item);
+                if (item === tab) {
+                    btn.className = 'flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl text-sm sm:text-base font-bold transition-all bg-gradient-to-r from-iktasa-800 to-iktasa-600 text-white shadow-md';
+                    content.classList.remove('hidden');
+                } else {
+                    btn.className = 'flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl text-sm sm:text-base font-bold transition-all text-slate-600 hover:text-iktasa-700';
+                    content.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. Kalkulator Simulasi Pembiayaan Interaktif (Margin Berjenjang Sesuai Tenor)
+        let simState = {
+            akad: 'Murabahah (Jual Beli)',
+            plafon: 15000000,
+            tenor: 12
+        };
+
+        const nominalRange = document.getElementById('sim-nominal-range');
+        const nominalInput = document.getElementById('sim-nominal-input');
+        const nominalDisplay = document.getElementById('sim-nominal-display');
+
+        function formatRupiah(angka) {
+            return 'Rp ' + Math.round(angka).toLocaleString('id-ID');
+        }
+
+        // Ketentuan Margin per Bulan:
+        // Tenor 6 bulan: 2% | Tenor 12 bulan: 2% | Tenor 18 bulan: 1,9% | Tenor 24 bulan: 1,75% | Tenor 36 bulan: 1,5%
+        function getMarginRate(months) {
+            if (months === 6 || months === 12) return { rate: 0.02, label: '2%' };
+            if (months === 18) return { rate: 0.019, label: '1,9%' };
+            if (months === 24) return { rate: 0.0175, label: '1,75%' };
+            return { rate: 0.015, label: '1,5%' };
+        }
+
+        function setSimAkad(akadName) {
+            simState.akad = akadName;
+            document.querySelectorAll('.akad-btn').forEach(btn => {
+                if (btn.dataset.akad === akadName) {
+                    btn.className = 'akad-btn py-3 px-4 rounded-xl text-xs sm:text-sm font-bold border border-cyan-300 bg-cyan-300 text-iktasa-950 transition-all text-center';
+                } else {
+                    btn.className = 'akad-btn py-3 px-4 rounded-xl text-xs sm:text-sm font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all text-center';
+                }
+            });
+            calculateSimulation();
+        }
+
+        function setTenor(months) {
+            simState.tenor = months;
+            document.querySelectorAll('.tenor-btn').forEach(btn => {
+                const isColSpan = parseInt(btn.dataset.tenor) === 36 ? ' col-span-2 sm:col-span-1' : '';
+                if (parseInt(btn.dataset.tenor) === months) {
+                    btn.className = 'tenor-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-bold border border-cyan-300 bg-cyan-300 text-iktasa-950 transition-all' + isColSpan;
+                } else {
+                    btn.className = 'tenor-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-bold border border-sky-600 bg-iktasa-950/60 hover:border-cyan-300 text-white transition-all' + isColSpan;
+                }
+            });
+            calculateSimulation();
+        }
+
+        function calculateSimulation() {
+            const P = simState.plafon;
+            const T = simState.tenor;
+            const marginInfo = getMarginRate(T);
+
+            const pokokPerBulan = P / T;
+            const marginPerBulan = P * marginInfo.rate;
+            const totalAngsuranBulanan = pokokPerBulan + marginPerBulan;
+            const totalMargin = marginPerBulan * T;
+            const totalPengembalian = P + totalMargin;
+
+            nominalDisplay.textContent = formatRupiah(P);
+
+            document.getElementById('sim-akad-badge').textContent = simState.akad;
+            document.getElementById('sim-margin-badge').textContent = `Margin ${marginInfo.label} / bulan`;
+            document.getElementById('sim-total-monthly').textContent = formatRupiah(totalAngsuranBulanan);
+
+            document.getElementById('sim-detail-plafon').textContent = formatRupiah(P);
+            document.getElementById('sim-detail-tenor').textContent = `${T} Bln (${marginInfo.label}/bln)`;
+            document.getElementById('sim-detail-pokok').textContent = formatRupiah(pokokPerBulan);
+            document.getElementById('sim-detail-margin').textContent = formatRupiah(marginPerBulan);
+            document.getElementById('sim-detail-total-margin').textContent = formatRupiah(totalMargin);
+            document.getElementById('sim-detail-total').textContent = formatRupiah(totalPengembalian);
+        }
+
+        nominalRange.addEventListener('input', (e) => {
+            simState.plafon = parseInt(e.target.value) || 1000000;
+            nominalInput.value = simState.plafon;
+            calculateSimulation();
+        });
+
+        nominalInput.addEventListener('input', (e) => {
+            let val = parseInt(e.target.value);
+            if (isNaN(val) || val < 0) val = 0;
+            if (val > 100000000) val = 100000000;
+            simState.plafon = val;
+            if (val >= 1000000) {
+                nominalRange.value = val;
+            }
+            calculateSimulation();
+        });
+
+        calculateSimulation();
+
+        // 4. Salin Nomor Rekening Resmi (7371570227) Sekali Klik
+        function copyAccountNumber(btnId) {
+            const rekText = '7371570227';
+            const tempInput = document.createElement('input');
+            tempInput.value = rekText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById(btnId);
+            if (btn) {
+                const label = btn.querySelector('.copy-label');
+                const originalText = label.textContent;
+                label.textContent = 'Tersalin!';
+                setTimeout(() => {
+                    label.textContent = originalText;
+                }, 2200);
+            }
+        }
+
+        // 5. Pre-fill Formulir Kontak
+        function preselectForm(serviceName) {
+            const selectEl = document.getElementById('service-type');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value === serviceName) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        function applyFromSimulator() {
+            const amountInput = document.getElementById('estimated-amount');
+            const noteInput = document.getElementById('address-note');
+            const marginInfo = getMarginRate(simState.tenor);
+            const pokokPerBulan = simState.plafon / simState.tenor;
+            const marginPerBulan = simState.plafon * marginInfo.rate;
+            const totalAngsuran = pokokPerBulan + marginPerBulan;
+            const totalMargin = marginPerBulan * simState.tenor;
+            const totalPengembalian = simState.plafon + totalMargin;
+
+            amountInput.value = formatRupiah(simState.plafon);
+
+            if (simState.akad.includes('Murabahah')) {
+                preselectForm('Pembiayaan Murabahah (Modal Usaha & Barang)');
+            } else if (simState.akad.includes('Mudharabah')) {
+                preselectForm('Pembiayaan Mudharabah (Bagi Hasil Usaha)');
+            } else {
+                preselectForm('Pembiayaan Musyarakah (Kemitraan Modal)');
+            }
+
+            noteInput.value = `Simulasi Pembiayaan (${simState.akad}): Plafon ${formatRupiah(simState.plafon)}, Tenor ${simState.tenor} Bulan, Margin ${marginInfo.label}/bln, Angsuran ${formatRupiah(totalAngsuran)}/bln, Total Margin ${formatRupiah(totalMargin)}, Total Pengembalian ${formatRupiah(totalPengembalian)}.`;
+
+            const formSection = document.getElementById('formulir-pengajuan');
+            if (formSection) {
+                formSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            document.getElementById('full-name').focus();
+        }
+
+        // 6. Pengiriman Formulir Langsung ke WhatsApp Admin (6287817163019)
+        const appForm = document.getElementById('application-form');
+        appForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('full-name').value.trim();
+            const service = document.getElementById('service-type').value;
+            const amount = document.getElementById('estimated-amount').value.trim() || 'Belum ditentukan';
+            const note = document.getElementById('address-note').value.trim() || '-';
+
+            const message =
+                `Assalamu'alaikum Warahmatullahi Wabarakatuh Admin BMT IKTASA (Ikhtiar Tata Syariah Amanah),%0A%0A` +
+                `Saya ingin mengajukan layanan / konsultasi syariah melalui website resmi BMT IKTASA:%0A` +
+                `━━━━━━━━━━━━━━━━━━━━%0A` +
+                `• *Nama Lengkap:* ${encodeURIComponent(name)}%0A` +
+                `• *Layanan/Produk:* ${encodeURIComponent(service)}%0A` +
+                `• *Nominal Rencana:* ${encodeURIComponent(amount)}%0A` +
+                `• *Catatan/Domisili:* ${encodeURIComponent(note)}%0A` +
+                `━━━━━━━━━━━━━━━━━━━━%0A` +
+                `Mohon informasi dan arahan selanjutnya. Jazakumullah khairan.`;
+
+            const waUrl = `https://wa.me/${ADMIN_WA_NUMBER}?text=${message}`;
+
+            const feedbackBox = document.getElementById('form-feedback-box');
+            const feedbackText = document.getElementById('form-feedback-text');
+            const waDirectLink = document.getElementById('wa-direct-link');
+
+            feedbackText.textContent = `Terima kasih Bapak/Ibu ${name}. Pengajuan "${service}" Anda telah disiapkan dan diarahkan ke WhatsApp Admin BMT IKTASA.`;
+            waDirectLink.href = waUrl;
+            feedbackBox.classList.remove('hidden');
+
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
